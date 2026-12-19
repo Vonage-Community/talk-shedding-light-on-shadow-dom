@@ -15,7 +15,7 @@
     "@eslint/js": "10.0.1",
     "cross-env": "10.1.0",
     "handlebars": "4.7.9",
-    "highlight.js": "11.11.1",
+    "highlight.js": "11.13.0",
     "reveal.js": "6.0.1",
     "vite": "8.0.3",
     "vite-plugin-handlebars": "2.0.0"
